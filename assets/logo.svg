@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1111 logo">
+<rect width="240" height="240" rx="52" fill="#03211d"/>
+<path d="M34 186 C 80 120, 110 200, 148 140 S 196 84, 208 92" fill="none" stroke="#14b8a6" stroke-width="7" opacity="0.55" stroke-linecap="round"/>
+<path d="M34 186 C 80 120, 110 200, 148 140 S 196 84, 208 92" fill="none" stroke="#2dd4bf" stroke-width="17" stroke-dasharray="2 30" stroke-linecap="round"/>
+<circle cx="34" cy="186" r="17" fill="#0d9488" stroke="#99f6e4" stroke-width="4"/>
+<circle cx="122" cy="168" r="17" fill="#0d9488" stroke="#99f6e4" stroke-width="4"/>
+<circle cx="208" cy="92" r="19" fill="#2dd4bf" stroke="#ecfdf5" stroke-width="4"/>
+<text x="120" y="52" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#ecfdf5">1111</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Gradual walking trail with distance markers">
+<rect width="880" height="460" fill="#03211d"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#ecfdf5">ARA 1111 — Gradual trail, week by week</text>
+<path d="M70 330 C 220 210, 300 360, 440 250 S 680 150, 810 190" fill="none" stroke="#2dd4bf" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 26"/>
+<path d="M70 330 C 220 210, 300 360, 440 250 S 680 150, 810 190" fill="none" stroke="#14b8a6" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+<circle cx="70" cy="330" r="17" fill="#0d9488" stroke="#99f6e4" stroke-width="3"/><text x="70" y="335" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#04201d">25%</text><text x="70" y="374" text-anchor="middle" font-family="monospace" font-size="15" fill="#99f6e4">5 min · 0.35 km</text>
+<circle cx="300" cy="322" r="17" fill="#0d9488" stroke="#99f6e4" stroke-width="3"/><text x="300" y="327" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#04201d">50%</text><text x="300" y="366" text-anchor="middle" font-family="monospace" font-size="15" fill="#99f6e4">10 min · 0.70 km</text>
+<circle cx="520" cy="205" r="17" fill="#0d9488" stroke="#99f6e4" stroke-width="3"/><text x="520" y="210" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#04201d">75%</text><text x="520" y="249" text-anchor="middle" font-family="monospace" font-size="15" fill="#99f6e4">15 min · 1.05 km</text>
+<circle cx="810" cy="190" r="17" fill="#0d9488" stroke="#99f6e4" stroke-width="3"/><text x="810" y="195" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#04201d">100%</text><text x="810" y="234" text-anchor="middle" font-family="monospace" font-size="15" fill="#99f6e4">20 min · 1.40 km</text>
+<rect x="70" y="416.0" width="130" height="24.0" rx="10" fill="#2dd4bf"/><text x="70" y="408.0" font-family="monospace" font-size="16" font-weight="700" fill="#ecfdf5">W1 12 min</text>
+<rect x="270" y="410.0" width="130" height="30.0" rx="10" fill="#2dd4bf"/><text x="270" y="402.0" font-family="monospace" font-size="16" font-weight="700" fill="#ecfdf5">W2 15 min</text>
+<rect x="470" y="404.0" width="130" height="36.0" rx="10" fill="#2dd4bf"/><text x="470" y="396.0" font-family="monospace" font-size="16" font-weight="700" fill="#ecfdf5">W3 18 min</text>
+<rect x="670" y="400.0" width="130" height="40.0" rx="10" fill="#2dd4bf"/><text x="670" y="392.0" font-family="monospace" font-size="16" font-weight="700" fill="#ecfdf5">W4 20 min</text>
+</svg>
